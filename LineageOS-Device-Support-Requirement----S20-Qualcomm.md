@@ -39,7 +39,7 @@ https://github.com/LineageOS/charter/blob/41b47565b0105be60171580afcc8195d28ff9a
 
 ## USB
 
-- [ ] **All devices with a USB port MUST support file access via MTP.**
+- [x] All devices with a USB port MUST support file access via MTP.
 - [x] All devices with USB tethering supported on their stock OS MUST support USB tethering.
 - [x] All devices with a USB port & Data SHOULD support USB tethering.
 
@@ -101,7 +101,7 @@ https://github.com/LineageOS/charter/blob/41b47565b0105be60171580afcc8195d28ff9a
 
 ## Proximity
 
-- [ ] **All devices with a proximity sensor MUST support the proximity sensor.**
+- [x] All devices with a proximity sensor MUST support the proximity sensor.
 
 ## Light
 
