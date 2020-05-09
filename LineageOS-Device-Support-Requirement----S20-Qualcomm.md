@@ -15,7 +15,7 @@ https://github.com/LineageOS/charter/blob/41b47565b0105be60171580afcc8195d28ff9a
 - [x] Phones MUST support speaker audio.
 - [ ] ~Tablet devices capable of in-call audio/speaker audio MUST support in-call/speaker audio.~
 - [ ] Devices SHOULD support any additional audio configuration inherent to their device (eg. echo cancellation, extra mics, etc).
-- [ ] All devices MUST support any other audio output supported by their stock OS (eg. headphone jack, USB-C, BT).
+- [ ] **All devices MUST support any other audio output supported by their stock OS (eg. headphone jack, USB-C, BT).**
 - [ ] ~All devices with FM radio capabilities in their stock OS SHOULD support FM.~
 
 ## RIL
