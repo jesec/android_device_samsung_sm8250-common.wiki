@@ -76,7 +76,7 @@ https://github.com/LineageOS/charter/blob/41b47565b0105be60171580afcc8195d28ff9a
 - [ ] ~All devices that do not include a built-in Display MUST support Display output via the hardware’s supported outputs (eg. Android TV - HDMI).~
 - [ ] ~All devices that support additional non-USB display interfaces SHOULD support those display output methods.~
 - [ ] All devices that support a USB-out display in their stock OS SHOULD support this display output (eg. MHL/Miracast/OTG).
-- [*] All devices that support HDR10 playback in their stock OS SHOULD support HDR10 playback.
+- [x] All devices that support HDR10 playback in their stock OS SHOULD support HDR10 playback.
 
 ## NFC
 
