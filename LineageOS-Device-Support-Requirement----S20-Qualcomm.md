@@ -80,7 +80,7 @@ https://github.com/LineageOS/charter/blob/41b47565b0105be60171580afcc8195d28ff9a
 
 ## NFC
 
-- [ ] **All devices with NFC supported in their stock OS MUST support NFC.**
+- [x] All devices with NFC supported in their stock OS MUST support NFC.
 
 ## Fingerprint Sensor
 
