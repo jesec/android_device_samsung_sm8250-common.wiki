@@ -1,15 +1,3 @@
 [LineageOS Review](https://review.lineageos.org/)
 
-repopick 270011
-
-repopick 270759
-
-repopick 275167
-
-repopick 275199
-
-repopick 275200
-
-repopick 275261
-
-repopick 275262
+repopick 275261 275675 275676 275677 275262 275767 275199 275200 275167 272924 270011 270759
