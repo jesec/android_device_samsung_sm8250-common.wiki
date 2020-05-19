@@ -1,3 +1,5 @@
 [LineageOS Review](https://review.lineageos.org/)
 
-repopick 270759 270011 275167 275767
+repopick -t prebuilt-bison-and-flex
+
+repopick 270011 275167
