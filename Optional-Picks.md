@@ -8,9 +8,11 @@ repopick -t ten-black-theme
 
 repopick -t latinime-q-improv
 
+repopick -t ten-back-exclusion
+
 repopick -t 10-hide-full-gestural-hint
 
-repopick -t click-to-partial-screenshot
+repopick -t 10-click-to-partial-screenshot
 
 repopick -t 10-clock-sdk-29
 
