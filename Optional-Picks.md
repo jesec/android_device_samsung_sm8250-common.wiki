@@ -8,4 +8,8 @@ repopick -t 10-click-to-partial-screenshot
 
 repopick -t 10-quick-qs-brightness
 
-repopick 275776 276510
+repopick -t 10-art-backports
+
+repopick 275776
+
+repopick 271017 276706 276711
