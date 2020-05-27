@@ -8,6 +8,6 @@ repopick -t 10-quick-qs-brightness
 
 repopick -t 10-art-backports
 
-repopick 275776
+repopick -t 10-expanded-volbar
 
-repopick 271017 276706 276711
+repopick 275776
