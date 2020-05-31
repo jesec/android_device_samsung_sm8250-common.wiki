@@ -1,7 +1,5 @@
 [LineageOS Review](https://review.lineageos.org/)
 
-repopick -t logical-partitions-recovery
-
 repopick -t 10-click-to-partial-screenshot
 
 repopick -t 10-quick-qs-brightness
